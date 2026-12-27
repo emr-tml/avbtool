@@ -1,5 +1,7 @@
 # avbtool
 <img width="128" height="128" alt="icon" src="https://github.com/user-attachments/assets/3ba6ad6f-874d-412d-8d16-4cc172d1abe9" />
+
+
 avbtool is a Python-based standalone Linux command-line utility used in Android to create, sign, inspect, and verify Android Verified Boot (AVB) images.
 
 
