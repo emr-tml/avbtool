@@ -5,8 +5,11 @@ Since it is packaged as a single binary using PyInstaller, you don't need Python
 
 Features:
 • Create vbmeta Images: Generates top-level vbmeta.img files with cryptographic signatures, public keys, and rollback protection data.
+
 • Sign & Patch Partitions: Appends hash footers (for boot, init_boot, dtbo, recovery) and hashtree footers (for system, vendor, product) to verify partition integrity.
+
 • Inspect & Verify: Reads image metadata, extracts public keys, and validates signature chains before flashing.
+
 • Manage AVB Footers: Allows stripping existing footers, calculating sizes, or disabling verification flags (--flags 2) when needed.
 
 Check the SHA256 with "sha256sum" before using it.
