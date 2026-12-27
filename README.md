@@ -25,3 +25,5 @@ Features:
 
 Check the SHA256 with "sha256sum" before using it.
 SHA256: 4b02e35af1bff3a5e302e452869aa3e63bb06aae2d2d755cc2aae2778a48f33c  avbtool
+
+Source Code: https://android.googlesource.com/platform/external/avb/+/master/avbtool.py
