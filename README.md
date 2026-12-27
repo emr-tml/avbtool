@@ -4,6 +4,7 @@ avbtool is a standalone Linux command-line utility used in Android to create, si
 Since it is packaged as a single binary using PyInstaller, you don't need Python or any pip dependencies installed. Just make the file executable using chmod +x avbtool and run it.
 
 Features:
+
 • Create vbmeta Images: Generates top-level vbmeta.img files with cryptographic signatures, public keys, and rollback protection data.
 
 • Sign & Patch Partitions: Appends hash footers (for boot, init_boot, dtbo, recovery) and hashtree footers (for system, vendor, product) to verify partition integrity.
